@@ -1,0 +1,17 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "too_slow.eror",
+	"name": "eror",
+	"version": "v0.0.1",
+	"developer": "Too Slow!",
+	"description": "Death",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
